@@ -46,6 +46,13 @@
   table{width:100%;border-collapse:collapse;margin:.8em 0}
   th,td{border:1px solid var(--border);padding:.4em .6em;text-align:left;vertical-align:top}
   th{letter-spacing:.05em;font-size:.95rem}
+  @media (max-width:640px){
+    table{border:none}
+    table tr:first-child{display:none}
+    table tr{display:block;border:1px solid var(--border);padding:.55em .8em;margin:0 0 .9em}
+    table td{display:block;border:none;padding:.18em 0}
+    table td::before{content:attr(data-label);display:block;font-size:.78rem;letter-spacing:.07em;color:var(--muted)}
+  }
   footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:34px}
   a{color:var(--ink)}
 
@@ -107,9 +114,9 @@
     crop &mdash; for William in two censuses and for his son in the third:</p>
     <table>
       <tr><th>Year</th><th>Operator</th><th>Land</th><th>Farm value</th><th>Tobacco</th><th>The rest of the farm</th></tr>
-      <tr><td>1850</td><td>William McAtee Jr.</td><td>170 improved, 120 unimproved acres</td><td>$1,200</td><td><strong>1,800 lb</strong></td><td>Corn 200 bu, wheat 20, oats 50; livestock $225 &mdash; 3 horses, 5 milch cows, 11 sheep, 8 swine; butter 200 lb, wool 30 lb, hay 3 tons</td></tr>
-      <tr><td>1860</td><td>William McAtee Jr.</td><td>100 improved, 290 unimproved acres</td><td>$3,900</td><td><strong>3,600 lb</strong></td><td>Wheat 80 bu, corn 50; livestock $400 &mdash; 3 horses, 4 milch cows, 8 sheep, 12 swine; the next three operators on the page reported 1,700, 1,600, and 1,200 lb of tobacco</td></tr>
-      <tr><td>1870</td><td>John S. McAtee</td><td>50 improved acres</td><td>$1,000</td><td><strong>2,000 lb</strong></td><td>Corn 370 bu, oats 50, winter wheat 20; livestock $336 &mdash; 2 horses, a milch cow, 12 sheep, 15 swine; the farm&rsquo;s whole production estimated at $811</td></tr>
+      <tr><td data-label="Year">1850</td><td data-label="Operator">William McAtee Jr.</td><td data-label="Land">170 improved, 120 unimproved acres</td><td data-label="Farm value">$1,200</td><td data-label="Tobacco"><strong>1,800 lb</strong></td><td data-label="The rest of the farm">Corn 200 bu, wheat 20, oats 50; livestock $225 &mdash; 3 horses, 5 milch cows, 11 sheep, 8 swine; butter 200 lb, wool 30 lb, hay 3 tons</td></tr>
+      <tr><td data-label="Year">1860</td><td data-label="Operator">William McAtee Jr.</td><td data-label="Land">100 improved, 290 unimproved acres</td><td data-label="Farm value">$3,900</td><td data-label="Tobacco"><strong>3,600 lb</strong></td><td data-label="The rest of the farm">Wheat 80 bu, corn 50; livestock $400 &mdash; 3 horses, 4 milch cows, 8 sheep, 12 swine; the next three operators on the page reported 1,700, 1,600, and 1,200 lb of tobacco</td></tr>
+      <tr><td data-label="Year">1870</td><td data-label="Operator">John S. McAtee</td><td data-label="Land">50 improved acres</td><td data-label="Farm value">$1,000</td><td data-label="Tobacco"><strong>2,000 lb</strong></td><td data-label="The rest of the farm">Corn 370 bu, oats 50, winter wheat 20; livestock $336 &mdash; 2 horses, a milch cow, 12 sheep, 15 swine; the farm&rsquo;s whole production estimated at $811</td></tr>
     </table>
     <p>The ground was the Clarksburg&ndash;Boyds country of Montgomery County. The
     home farm the heirs later divided was <strong>Friend in Need</strong>, with parts
