@@ -77,10 +77,25 @@ ground `#33241a`, paper text `#f7f1e1`, .82rem, radius 3px) and a
 centred flex `.legendbar`; its table is centred with right-aligned
 numeric columns, and its small-screen breakpoint is 700px, not 640px.
 
-## Dark mode
+## Dark mode — the night scheme
 
-None. No `prefers-color-scheme` query, no `data-theme`, no toggle on
-any of the six pages; the Record palette is the only scheme.
+The canon night scheme (Style of Record, "The night scheme," ruled
+2027-01-02) is applied on all six pages: a
+`@media (prefers-color-scheme: dark)` block at the foot of each
+page's `<style>` re-declares the `:root` tokens by role — paper
+`#171009`, tile `#241a12`, ink `#f7f1e1`, muted `#b39b72`, border
+`#8a7a58`. No toggle, no JavaScript; light rendering is unchanged.
+The livery rules of the canon hold: crimson survives as filled
+ground only (the kit ribbon, unchanged in both schemes) and crimson
+text would become gold — no page here sets crimson text. Artwork
+keeps its own ground; the nameplate is transparent and sits directly
+on the night ground. The Ground carries three extra mappings in its
+block: the tooltip (the ink/paper pair itself) inverts; the map's
+paper strokes (`stroke="#f7f1e1"`) take the tile value and its ink
+labels (`fill="#33241a"`) the ink value, while the map's data fills
+keep their colours; and its small-screen table literals
+(`#fffdf6`, `#f3ecd9`, `#ddd0ae`) take the tile and border values
+under `prefers-color-scheme: dark` at max-width 700px.
 
 ## Estate kit status
 

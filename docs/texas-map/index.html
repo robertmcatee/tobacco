@@ -45,6 +45,23 @@
     table td.county{justify-content:center;font-weight:bold;font-size:1.05rem;background:#f3ecd9;text-align:center}
     table td.county::before{content:none}
   }
+  /* The night scheme (Style of Record, ruled 2027-01-02), by role.
+     The map's data fills keep their colours; its paper strokes take
+     the tile's role, its ink labels the ink's, and the tooltip — the
+     ink/paper pair itself — inverts with the scheme. */
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#171009; --tile:#241a12; --ink:#f7f1e1; --muted:#b39b72; --border:#8a7a58;
+    }
+    #tip{background:#f7f1e1;color:#171009}
+    #mapwrap svg [stroke="#f7f1e1"]{stroke:#241a12}
+    #mapwrap svg text[fill="#33241a"]{fill:#f7f1e1}
+  }
+  @media (prefers-color-scheme: dark) and (max-width:700px){
+    table tr{background:#241a12}
+    table td{border-bottom-color:#8a7a58}
+    table td.county{background:#241a12}
+  }
 </style><link rel="stylesheet" href="https://robertmcatee.net/assets/estate/estate.css">
 <script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
 </head><body>
